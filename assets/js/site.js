@@ -1,0 +1,1 @@
+document.querySelectorAll('.team-menu .nav-link').forEach(a=>a.addEventListener('click',()=>bootstrap.Offcanvas.getInstance(document.querySelector('#siteMenu'))?.hide()));
